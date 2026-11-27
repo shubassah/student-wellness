@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Student Mental Wellness Prediction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+  <button type="button" class="theme" id="theme" aria-label="Switch between dark and light mode">🌙</button>
+  <div class="hero-in">
+    <span class="eyebrow">Student Mental Wellness Prediction</span>
+    <h1>Your Mind, Your Patterns, Your Wellbeing</h1>
+    <p>Discover how your daily habits, screen time, sleep, and stress shape your overall wellbeing — powered by data, designed to bring clarity.</p>
+    <ul><li>3 short steps</li><li>About 1 minute</li><li>Personal action plan</li></ul>
+  </div>
+</header>
+
+<main>
+  <p class="err" id="err" role="alert" hidden></p>
+
+  <section class="card wizard" id="wizard" aria-live="polite">
+    <div class="prog" id="prog"></div>
+    <p class="step-n" id="step-n"></p>
+    <h2 id="step-t"></h2>
+    <p class="step-s" id="step-s"></p>
+    <div class="fgrid" id="fields"></div>
+    <div class="nav">
+      <button type="button" class="btn ghost" id="back">Back</button>
+      <button type="button" class="btn" id="next">Next</button>
+    </div>
+  </section>
+
+  <section class="card load" id="loading" hidden>
+    <div class="sp"></div>
+    <h2>Reading your patterns…</h2>
+    <p>The first read can take up to a minute while the server wakes up.</p>
+  </section>
+
+  <section id="results" hidden></section>
+</main>
+
+<footer class="foot">
+  <p>For information only, not a medical or clinical assessment. If you are struggling, please talk to someone you trust or a professional.</p>
+  <p>If you are under 18, please share how you feel with a parent, teacher or another adult you trust.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
