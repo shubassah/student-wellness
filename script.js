@@ -2,7 +2,7 @@
   "use strict";
   // Local backend when opened on your computer, hosted API otherwise.
   const isLocal = ["localhost", "127.0.0.1", ""].includes(location.hostname);
-  const API = isLocal ? "http://127.0.0.1:2200" : "https://mansik-santulan-score.onrender.com";
+  const API = isLocal ? "http://127.0.0.1:2200" : "https://student-wellness-api-1mna.onrender.com";
   const $ = (s) => document.querySelector(s);
 
   const S = { age: "", gender: "", country: "", academic_level: "", most_used_platform: "", purpose_of_use: "",
